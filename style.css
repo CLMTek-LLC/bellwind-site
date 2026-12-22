@@ -190,7 +190,9 @@ footer a { color: inherit; }
 	.hero video { display: none; }
 }
 
+a.pill { text-decoration: none; }
 a.pill:not([href]) { cursor: default; }
 a.pill[href]:hover { background: var(--gate-dark); color: #fff; }
 .store { display: inline-block; }
 .store img { display: block; height: 3.25rem; width: auto; }
+.soon { display: block; margin-top: 0.75rem; font-size: 0.9rem; opacity: 0.85; text-shadow: 0 1px 6px rgb(0 0 0 / 0.5); }
