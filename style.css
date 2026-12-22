@@ -189,3 +189,8 @@ footer a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
 	.hero video { display: none; }
 }
+
+a.pill:not([href]) { cursor: default; }
+a.pill[href]:hover { background: var(--gate-dark); color: #fff; }
+.store { display: inline-block; }
+.store img { display: block; height: 3.25rem; width: auto; }
