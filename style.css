@@ -197,3 +197,12 @@ a.pill[href]:hover { background: var(--gate-dark); color: #fff; }
 .store { display: inline-block; }
 .store img { display: block; height: 3.25rem; width: auto; }
 .soon { display: block; margin-top: 0.75rem; font-size: 0.9rem; opacity: 0.85; text-shadow: 0 1px 6px rgb(0 0 0 / 0.5); }
+
+.play img {
+	display: block;
+	width: min(100%, 40rem);
+	height: auto;
+	margin: 1.25rem auto 0;
+	border-radius: 18px;
+	box-shadow: 0 10px 30px rgb(60 30 10 / 0.22);
+}
